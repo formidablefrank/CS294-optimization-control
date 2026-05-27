@@ -1,0 +1,38 @@
+\documentclass[a4paper, 11pt]{article}
+\usepackage{graphicx, float, url, hyperref, lscape, afterpage, amsthm, amsmath, mathtools}
+
+\begin{document}
+
+\section*{Problem 6}
+Consider the optimal control problem:
+\begin{equation*}
+\text{minimize} \quad \int_0^T \frac{1}{2}u(t)^2 \; dt \quad \text{subject to} \quad \dot{x_1}=-x_1+x_2, \quad \dot{x_2}=-2x_2+u,
+\end{equation*}
+
+where $u$ is unrestricted, $x_1(0)$ and $x_2(0)$ are known, $T$ is given and $x_1(T)$ and $x_2(T)$ are to be made to vanish. Rewrite the problem in terms of new variables, $z_1 = (x_1 + x_2)e^t$ and $z_2 = x_2 e^{2t}$ and then show that the optimal control takes the form $u = \lambda_1e^t + \lambda_2e^{2t}$, for some constants $\lambda_1$ and $\lambda_2$. Find equations for $x_1(0)$, $x_2(0)$ in terms of $\lambda_1$, $\lambda_2$ and $T$, which you could in principle solve for $\lambda_1$, $\lambda_2$ in terms of $x_1(0)$, $x_2(0)$ and $T$.
+
+Compare a linear feedback controller of the form $u(t) = -k_1x_1(t) - k_2x_2(t)$, where $k_1$ and $k_2$ are constants. Show that with this controller $x_1$ and $x_2$ cannot be made to vanish in finite time. Discuss the choice of optimal control with a quadratic performance criterion as opposed to linear feedback control, indication which is likely to be more appropriate in given circumstances.
+
+\textbf{Solution.} Get values of $\dot{z_1}$ and $\dot{z_2}$ and express in terms of $x_1$, $x_2$ and $u$ using the plant equations.
+\begin{align*}
+z_1 &= (x_1 + x_2)e^t\\
+\dot{z_1} &= (x_1 + x_2)e^t + (\dot{x_1} + \dot{x_2})e^t\\
+\dot{z_1} &= (x_1 + x_2)e^t + (x_1 - x_2 + u)e^t\\
+\dot{z_1} &= 2x_1e^t + ue^t
+\end{align*}
+\begin{align*}
+z_2 &= x_2 e^{2t}\\
+\dot{z_2} &= 2x_2 e^{2t} + \dot{x_2} e^{2t}\\
+\dot{z_2} &= 2x_2 e^{2t} + (-2x_2 + u) e^{2t}\\
+\dot{z_2} &= u e^{2t}
+\end{align*}
+
+To get the optimal control, construct the Hamiltonian and set $\frac{\partial H}{\partial u} = 0$:
+\begin{align*}
+H(x_1, x_2, \lambda_1, \lambda_2, u) &= \lambda_1(2x_1e^t + ue^t) + \lambda_2 u e^{2t} + \frac{1}{2}u^2\\
+\frac{\partial H}{\partial u} &= \lambda_1 e^t + \lambda_2 e^{2t} + u = 0\\
+u &= \lambda_1 e^t + \lambda_2 e^{2t},
+\end{align*}
+since $\lambda_1$ and $\lambda_2$ can be any constants.
+
+\end{document}

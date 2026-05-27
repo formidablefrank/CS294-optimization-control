@@ -1,0 +1,142 @@
+\documentclass[a4paper, 11pt]{article}
+\usepackage{graphicx, float, url, hyperref, lscape, afterpage, amsthm, amsmath, mathtools}
+
+\begin{document}
+\textbf{3.} Consider the continuous-time system with scalar state variable, plant equation $\dot{x} = u$ and cost function $Q \int_{0}^{h} u^2\:dt + x(h)^2$. By writing the DP equation in infinitesimal form and taking the appropriate limit, show that the value function satisfies
+
+\begin{equation*}
+	0 = \frac{\partial F}{\partial t} + \inf_u \left[Qu^2 + \frac{\partial F}{\partial x}u\right], \quad s>0
+\end{equation*}
+
+Show that $F$ and the optimal control with time $s$ to go are
+
+\begin{equation*}
+	F = \frac{Qx^2}{Q+s}, \quad u = -\frac{x}{Q+s}.
+\end{equation*}
+
+\textbf{Solution.} Given the plant equation and the cost function above; and for sufficiently small time $\delta$, the DP equation have the form
+
+\begin{equation*}
+F(x, t) = \inf_u \left[Qu^2\delta + F(x+u\delta, t + \delta)\right], \quad F(x, h) = x(h)^2.
+\end{equation*}
+
+Getting the derivative with respect to $\delta$, the DP equation is now
+
+\begin{align*}
+	0 &= \inf_u \left[Qu^2 + \frac{\partial F}{\partial x} u + \frac{\partial F}{\partial t}\right]\\
+	0 &= \frac{\partial F}{\partial t} + \inf_u \left[Qu^2 +  \frac{\partial F}{\partial x} u \right]
+\end{align*}
+
+We will capture the properties of value function and optimal control before solving for them. Minimizing control is achieved when
+
+\begin{align*}
+	0 &= \frac{d}{du}\left[ Qu^2 + \frac{\partial F}{\partial x}u \right]\\
+	0 &= 2Qu + \frac{\partial F}{\partial x}\\
+	u &= \frac{-1}{2Q} \cdot \frac{\partial F}{\partial x}
+\end{align*}
+
+Applying the minimizing control in the DP equation, we will have the following
+
+\begin{align*}
+	0 &= \frac{\partial F}{\partial t} + Q\cdot  \left[\frac{-1}{2Q} \cdot \frac{\partial F}{\partial x}\right]^2 + \frac{\partial F}{\partial x} \cdot \left[ \frac{-1}{2Q} \cdot \frac{\partial F}{\partial x}\right]\\
+	0 &= \frac{\partial F}{\partial t} + \frac{1}{4Q}\left(\frac{\partial F}{\partial x}\right)^2 - \frac{2}{4Q}\left(\frac{\partial F}{\partial x}\right)^2\\
+	0 &= \frac{\partial F}{\partial t} - \frac{1}{4Q}\left(\frac{\partial F}{\partial x}\right)^2\\
+	\frac{\partial F}{\partial t} &=\frac{1}{4Q} \left(\frac{\partial F}{\partial x}\right)^2
+\end{align*}
+
+Given these properties which turn out to a system of PDEs, we have \textit{ansatz} for the value function, given by
+
+\begin{equation*}
+	F_s(x) = \Pi_s x^2, \quad s = t-h
+\end{equation*}
+
+Where $s$ is defined as time to go. Getting $\Pi_s$, $u_s$ and $F_s(x)$ requires backward induction from the final cost where $s = 0$. The DP equation in terms of $s$ is given by
+
+\begin{align*}
+	F_s(x) &= \inf_u \left[Qu^2 + F_{s-1}(x+u)\right]\\
+	F_0(x) &= x^2
+\end{align*}
+
+using $s = 0$, we can easily see that $\Pi_0=1$. This is the base case. We assume now that the equation above applies for $s>0$. Using $s = 1$,
+
+\begin{align*}
+F_1(x) &= \inf_u \left[Qu^2 + F_0(x+u)\right]\\
+F_1(x) &= \inf_u \left[Qu^2 + x^2 + 2xu + u^2\right]\\
+\end{align*}
+
+Minimizing control is achieved when
+
+\begin{align*}
+0 &= \frac{d}{du}\left[Qu^2 + x^2 + 2xu + u^2\right]\\
+0 &= 2Qu + 2x + 2u\\
+-x &= u(Q + 1)\\
+u_1 &= -\frac{x}{Q + 1}
+\end{align*}
+
+Applying $u_1$ to $F_1(x)$, we have
+
+\begin{align*}
+F_1(x) &= Q\left(-\frac{x}{Q + 1}\right)^2 + x^2 + 2x \left(-\frac{x}{Q + 1}\right) + \left(-\frac{x}{Q + 1}\right)^2\\
+F_1(x) &= (Q+1) \left(\frac{x}{Q+1}\right)^2 + x^2 \left(1-\frac{2}{Q+1}\right)\\
+F_1(x) &= \frac{x^2}{Q+1} + x^2 \left(1-\frac{2}{Q+1}\right)\\
+F_1(x) &= x^2\left(1-\frac{1}{Q+1}\right)\\
+F_1(x) &= x^2\left(\frac{Q}{Q+1}\right)\\
+\Pi_1 &= \frac{Q}{Q+1}
+\end{align*}
+
+Moving on with $s=2$, we have
+
+\begin{align*}
+F_2(x) &= \inf_u \left[Qu^2 + F_1(x+u)\right]\\
+F_2(x) &= \inf_u \left[Qu^2 + \frac{Q}{Q+1}(x^2+2xu+u^2)\right]\\
+\end{align*}
+
+The minimizing control is achieved when
+
+\begin{align*}
+0 &= \frac{d}{du}\left[Qu^2 + \frac{Q}{Q+1}(x^2 + 2xu + u^2)\right]\\
+0 &= 2Qu + \frac{Q}{Q+1}(2x + 2u)\\
+0 &= Qu + \frac{Qu}{Q+1} + \frac{Qx}{Q+1}\\
+\frac{-Qx}{Q+1} &= Qu\left(1+\frac{1}{Q+1}\right)\\
+\frac{-x}{Q+1} &= u\left(\frac{Q+2}{Q+1}\right)\\
+u_2 &= -\frac{x}{Q + 2}
+\end{align*}
+
+
+Applying $u_2$ to $F_2(x)$, we have
+
+\begin{align*}
+F_2(x) &= Q\left(-\frac{x}{Q + 2}\right)^2 + x^2 + 2x \left(-\frac{x}{Q + 2}\right) + \left(-\frac{x}{Q + 2}\right)^2\\
+F_2(x) &= x^2 \left[ \frac{Q}{(Q+2)^2} + \frac{Q}{Q+1} \left( 1- \frac{2}{Q+2} + \frac{1}{(Q+2)^2} \right)\right]\\
+F_2(x) &= x^2 \left[ \frac{1}{(Q+2)^2} \left( Q + \frac{Q}{Q+1} \right) +  \frac{Q}{Q+1} - \frac{2Q}{(Q+1)(Q+2)} \right]\\
+F_2(x) &= x^2\left[ \frac{Q}{(Q+2)^2}\left(\frac{Q+2}{Q+1}\right) + \frac{Q^2 + 2Q-2Q}{(Q+1)(Q+2)}\right]\\
+F_2(x) &= x^2\left[\frac{Q}{(Q+1)(Q+2)} + \frac{Q^2}{(Q+1)(Q+2)}\right]\\
+F_2(x) &= x^2\left[\frac{Q(Q+1)}{(Q+1)(Q+2)}\right]\\
+F_2(x) &= x^2\left(\frac{Q}{Q+2}\right)\\
+\Pi_2 &= \frac{Q}{Q+2}
+\end{align*}
+
+Similarly for $s>2$, one can show that the value function and the minimizing control is indeed
+
+\begin{equation*}
+	F = \frac{Qx^2}{Q+s}, \quad u = -\frac{x}{Q+s}.
+\end{equation*}
+
+Lastly, we need to check if $F$ and $u$ satisfies the properties derived from the original DP equation.
+
+\begin{align*}
+	u &= \frac{-1}{2Q}\cdot\frac{\partial F}{\partial x}\\
+	u &= \frac{-1}{2Q} \cdot \frac{2Qx}{Q+s}\\
+	u &= -\frac{x}{Q+s}
+\end{align*}
+
+\begin{align*}
+\frac{\partial F}{\partial t} &= \frac{1}{4Q} \left(\frac{\partial F}{\partial x}\right)^2\\
+\frac{\partial F}{\partial s}\cdot\frac{ds}{dt} &= \frac{1}{4Q} \left(\frac{\partial F}{\partial x}\right)^2\\
+\frac{-Qx^2}{(Q+s)^2}(-1) &= \frac{1}{4Q}\left(\frac{2Qx}{Q+s}\right)^2\\
+\frac{Qx^2}{(Q+s)^2} &= \frac{1}{4Q}\left(\frac{2Qx}{Q+s}\right)^2\\
+\frac{Qx^2}{(Q+s)^2} &= \frac{1}{4Q}\cdot\frac{4Q^2x^2}{(Q+s)^2}\\
+\frac{Qx^2}{(Q+s)^2} &= \frac{Qx^2}{(Q+s)^2}
+\end{align*}
+Therefor, our choice of $F$ and $u$ is indeed correct. END OF SOLUTION
+\end{document}

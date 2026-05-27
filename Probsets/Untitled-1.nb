@@ -1,0 +1,4844 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 10.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[    128375,       4834]
+NotebookOptionsPosition[    112168,       4275]
+NotebookOutlinePosition[    112544,       4291]
+CellTagsIndexPosition[    112501,       4288]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{"p0", " ", "=", " ", 
+  RowBox[{"IdentityMatrix", "[", "2", "]"}]}]], "Input",
+ CellChangeTimes->{{3.654325504378694*^9, 3.654325525462962*^9}}],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"1", ",", "0"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"0", ",", "1"}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{3.6543255265184665`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"DisplayForm", "[", "p0", "]"}]], "Input",
+ CellChangeTimes->{{3.6543255280918713`*^9, 3.6543255521226497`*^9}}],
+
+Cell[BoxData[
+ TagBox[
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{"1", ",", "0"}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "1"}], "}"}]}], "}"}],
+  DisplayForm]], "Output",
+ CellChangeTimes->{3.654325552626951*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p0", "//", "MatrixForm"}]], "Input",
+ CellChangeTimes->{{3.654325557066367*^9, 3.654325559949198*^9}}],
+
+Cell[BoxData[
+ TagBox[
+  RowBox[{"(", "\[NoBreak]", GridBox[{
+     {"1", "0"},
+     {"0", "1"}
+    },
+    GridBoxAlignment->{
+     "Columns" -> {{Center}}, "ColumnsIndexed" -> {}, "Rows" -> {{Baseline}}, 
+      "RowsIndexed" -> {}},
+    GridBoxSpacings->{"Columns" -> {
+        Offset[0.27999999999999997`], {
+         Offset[0.7]}, 
+        Offset[0.27999999999999997`]}, "ColumnsIndexed" -> {}, "Rows" -> {
+        Offset[0.2], {
+         Offset[0.4]}, 
+        Offset[0.2]}, "RowsIndexed" -> {}}], "\[NoBreak]", ")"}],
+  Function[BoxForm`e$, 
+   MatrixForm[BoxForm`e$]]]], "Output",
+ CellChangeTimes->{3.654325560636602*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p0", "=", "1"}]], "Input",
+ CellChangeTimes->{{3.654325565014129*^9, 3.6543255862668333`*^9}, {
+  3.65432581427967*^9, 3.6543258582702503`*^9}, {3.6543259588495393`*^9, 
+  3.6543259946602063`*^9}}],
+
+Cell[BoxData["1"], "Output",
+ CellChangeTimes->{3.654325995627408*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p1", "=", " ", 
+  RowBox[{
+   RowBox[{"Q", "*", "A", "*", "A"}], " ", "-", " ", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"A", "*", "B", "*", "p0"}], ")"}], "*", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"Q", "+", 
+       RowBox[{"B", "*", "B", "*", "p0"}]}], ")"}], "^", 
+     RowBox[{"(", 
+      RowBox[{"-", "1"}], ")"}]}], "*", 
+    RowBox[{"(", 
+     RowBox[{"A", "*", "B", "*", "p0"}], ")"}]}]}]}]], "Input",
+ CellChangeTimes->{{3.6543260043541236`*^9, 3.6543260763640575`*^9}, {
+  3.6543262385648212`*^9, 3.6543262390198283`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.654326076868258*^9, 3.6543262398773413`*^9}]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"f", "[", "x_", "]"}], ":=", 
+  RowBox[{
+   RowBox[{"Q", "*", "A", "*", "A"}], " ", "-", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"A", "*", "B", "*", "x"}], ")"}], "*", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"Q", "+", 
+       RowBox[{"B", "*", "B", "*", "x"}]}], ")"}], "^", 
+     RowBox[{"(", 
+      RowBox[{"-", "1"}], ")"}]}], "*", 
+    RowBox[{"(", 
+     RowBox[{"A", "*", "B", "*", "x"}], ")"}]}]}]}]], "Input",
+ CellChangeTimes->{{3.654326104254831*^9, 3.6543261293752775`*^9}, {
+  3.6543262218500648`*^9, 3.65432625473857*^9}}],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p1", "=", 
+  RowBox[{"f", "[", "p0", "]"}]}]], "Input",
+ CellChangeTimes->{{3.654326267386264*^9, 3.654326277700923*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{{3.6543262696237984`*^9, 3.65432627817343*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["p1"], "Input",
+ CellChangeTimes->{{3.654326280519466*^9, 3.654326280591967*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.6543262809419727`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p2", "=", 
+  RowBox[{"f", "[", "p1", "]"}]}]], "Input",
+ CellChangeTimes->{{3.654326282864502*^9, 3.65432628728957*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"]}], 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+   RowBox[{"Q", "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"]}], 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}]], "Output",
+ CellChangeTimes->{3.654326288014581*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p3", "=", 
+  RowBox[{"f", "[", "p2", "]"}]}]], "Input",
+ CellChangeTimes->{{3.6543263009257793`*^9, 3.654326303884325*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"], " ", 
+         SuperscriptBox[
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+            FractionBox[
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"]}], 
+             RowBox[{
+              SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+        RowBox[{"Q", "+", 
+         RowBox[{
+          SuperscriptBox["B", "2"], " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+            FractionBox[
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"]}], 
+             RowBox[{
+              SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}], ")"}], 
+     "2"]}], 
+   RowBox[{"Q", "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"], " ", 
+         SuperscriptBox[
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+            FractionBox[
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"]}], 
+             RowBox[{
+              SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+        RowBox[{"Q", "+", 
+         RowBox[{
+          SuperscriptBox["B", "2"], " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+            FractionBox[
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"]}], 
+             RowBox[{
+              SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}], 
+      ")"}]}]}]]}]], "Output",
+ CellChangeTimes->{3.6543263050018425`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p4", "=", 
+  RowBox[{"f", "[", "p3", "]"}]}]], "Input",
+ CellChangeTimes->{{3.654326925742487*^9, 3.6543269336429386`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"], " ", 
+         SuperscriptBox[
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+            FractionBox[
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"], " ", 
+              SuperscriptBox[
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{
+                  SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+                 FractionBox[
+                  RowBox[{
+                   SuperscriptBox["A", "2"], " ", 
+                   SuperscriptBox["B", "2"]}], 
+                  RowBox[{
+                   SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+             RowBox[{"Q", "+", 
+              RowBox[{
+               SuperscriptBox["B", "2"], " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{
+                  SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+                 FractionBox[
+                  RowBox[{
+                   SuperscriptBox["A", "2"], " ", 
+                   SuperscriptBox["B", "2"]}], 
+                  RowBox[{
+                   SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}], 
+           ")"}], "2"]}], 
+        RowBox[{"Q", "+", 
+         RowBox[{
+          SuperscriptBox["B", "2"], " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+            FractionBox[
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"], " ", 
+              SuperscriptBox[
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{
+                  SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+                 FractionBox[
+                  RowBox[{
+                   SuperscriptBox["A", "2"], " ", 
+                   SuperscriptBox["B", "2"]}], 
+                  RowBox[{
+                   SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+             RowBox[{"Q", "+", 
+              RowBox[{
+               SuperscriptBox["B", "2"], " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{
+                  SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+                 FractionBox[
+                  RowBox[{
+                   SuperscriptBox["A", "2"], " ", 
+                   SuperscriptBox["B", "2"]}], 
+                  RowBox[{
+                   SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}], 
+           ")"}]}]}]]}], ")"}], "2"]}], 
+   RowBox[{"Q", "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"], " ", 
+         SuperscriptBox[
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+            FractionBox[
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"], " ", 
+              SuperscriptBox[
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{
+                  SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+                 FractionBox[
+                  RowBox[{
+                   SuperscriptBox["A", "2"], " ", 
+                   SuperscriptBox["B", "2"]}], 
+                  RowBox[{
+                   SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+             RowBox[{"Q", "+", 
+              RowBox[{
+               SuperscriptBox["B", "2"], " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{
+                  SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+                 FractionBox[
+                  RowBox[{
+                   SuperscriptBox["A", "2"], " ", 
+                   SuperscriptBox["B", "2"]}], 
+                  RowBox[{
+                   SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}], 
+           ")"}], "2"]}], 
+        RowBox[{"Q", "+", 
+         RowBox[{
+          SuperscriptBox["B", "2"], " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+            FractionBox[
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"], " ", 
+              SuperscriptBox[
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{
+                  SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+                 FractionBox[
+                  RowBox[{
+                   SuperscriptBox["A", "2"], " ", 
+                   SuperscriptBox["B", "2"]}], 
+                  RowBox[{
+                   SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+             RowBox[{"Q", "+", 
+              RowBox[{
+               SuperscriptBox["B", "2"], " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{
+                  SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+                 FractionBox[
+                  RowBox[{
+                   SuperscriptBox["A", "2"], " ", 
+                   SuperscriptBox["B", "2"]}], 
+                  RowBox[{
+                   SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}], 
+           ")"}]}]}]]}], ")"}]}]}]]}]], "Output",
+ CellChangeTimes->{3.6543269344409847`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["p1"], "Input",
+ CellChangeTimes->{{3.654327461705142*^9, 3.6543274829883595`*^9}, {
+  3.654328493407131*^9, 3.654328499401042*^9}},
+ NumberMarks->False],
+
+Cell[BoxData["$Aborted"], "Output",
+ CellChangeTimes->{3.6543286375584416`*^9}]
+}, Open  ]],
+
+Cell[BoxData["p1"], "Input",
+ CellChangeTimes->{{3.6543285130412674`*^9, 3.6543285130880675`*^9}}],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["p1"], "Input",
+ CellChangeTimes->{{3.6543286407262473`*^9, 3.6543286407730474`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.654328641178648*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Expand", "[", "p1", "]"}]], "Input",
+ CellChangeTimes->{{3.654328649238366*^9, 3.6543286528615723`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.654328653423174*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "p1", "]"}]], "Input",
+ CellChangeTimes->{{3.6543286553751774`*^9, 3.654328658289783*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["A", "2"], " ", 
+  RowBox[{"(", 
+   RowBox[{"Q", "-", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]], "Output",
+ CellChangeTimes->{3.654328658679784*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "p2", "]"}]], "Input",
+ CellChangeTimes->{{3.6543286635125933`*^9, 3.6543286679266605`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["A", "2"], " ", 
+  RowBox[{"(", 
+   RowBox[{"Q", "-", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["A", "4"], " ", 
+      SuperscriptBox["B", "2"], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox["B", "2"], " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+         SuperscriptBox["Q", "2"]}], ")"}], "2"]}], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"Q", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], "+", 
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{
+            SuperscriptBox["B", "2"], " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+           SuperscriptBox["Q", "2"]}], ")"}]}]}], ")"}]}]]}], 
+   ")"}]}]], "Output",
+ CellChangeTimes->{3.6543286682854605`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "p3", "]"}]], "Input",
+ CellChangeTimes->{{3.654330057328928*^9, 3.6543300598750734`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["A", "2"], " ", 
+  RowBox[{"(", 
+   RowBox[{"Q", "-", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["A", "4"], " ", 
+      SuperscriptBox["B", "2"], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"Q", "-", 
+         FractionBox[
+          RowBox[{
+           SuperscriptBox["A", "4"], " ", 
+           SuperscriptBox["B", "2"], " ", 
+           SuperscriptBox[
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{
+               SuperscriptBox["B", "2"], " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+              SuperscriptBox["Q", "2"]}], ")"}], "2"]}], 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{
+             SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"Q", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], "+", 
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"], " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{
+                 SuperscriptBox["B", "2"], " ", 
+                 RowBox[{"(", 
+                  RowBox[{
+                   RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+                SuperscriptBox["Q", "2"]}], ")"}]}]}], ")"}]}]]}], ")"}], 
+       "2"]}], 
+     RowBox[{"Q", "+", 
+      RowBox[{
+       SuperscriptBox["A", "2"], " ", 
+       SuperscriptBox["B", "2"], " ", 
+       RowBox[{"(", 
+        RowBox[{"Q", "-", 
+         FractionBox[
+          RowBox[{
+           SuperscriptBox["A", "4"], " ", 
+           SuperscriptBox["B", "2"], " ", 
+           SuperscriptBox[
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{
+               SuperscriptBox["B", "2"], " ", 
+               RowBox[{"(", 
+                RowBox[{
+                 RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+              SuperscriptBox["Q", "2"]}], ")"}], "2"]}], 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{
+             SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"Q", " ", 
+              RowBox[{"(", 
+               RowBox[{
+                SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], "+", 
+             RowBox[{
+              SuperscriptBox["A", "2"], " ", 
+              SuperscriptBox["B", "2"], " ", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{
+                 SuperscriptBox["B", "2"], " ", 
+                 RowBox[{"(", 
+                  RowBox[{
+                   RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+                SuperscriptBox["Q", "2"]}], ")"}]}]}], ")"}]}]]}], 
+        ")"}]}]}]]}], ")"}]}]], "Output",
+ CellChangeTimes->{3.6543300606571183`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"1", "/", "p2"}]], "Input",
+ CellChangeTimes->{{3.6543304681031446`*^9, 3.654330468696946*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["B", "2"], " ", 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+        FractionBox[
+         RowBox[{
+          SuperscriptBox["A", "2"], " ", 
+          SuperscriptBox["B", "2"]}], 
+         RowBox[{
+          SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+    RowBox[{"Q", "+", 
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+        FractionBox[
+         RowBox[{
+          SuperscriptBox["A", "2"], " ", 
+          SuperscriptBox["B", "2"]}], 
+         RowBox[{
+          SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}]]], "Output",
+ CellChangeTimes->{3.6543304694789476`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  RowBox[{"1", "/", "p2"}], "]"}]], "Input",
+ CellChangeTimes->{{3.6543304716833534`*^9, 3.6543304757247605`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "-", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["A", "4"], " ", 
+       SuperscriptBox["B", "2"], " ", 
+       SuperscriptBox[
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox["B", "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+          SuperscriptBox["Q", "2"]}], ")"}], "2"]}], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"Q", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], "+", 
+         RowBox[{
+          SuperscriptBox["A", "2"], " ", 
+          SuperscriptBox["B", "2"], " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["B", "2"], " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+            SuperscriptBox["Q", "2"]}], ")"}]}]}], ")"}]}]]}], 
+    ")"}]}]]], "Output",
+ CellChangeTimes->{3.6543304931754107`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"FullSimplify", "[", 
+  RowBox[{"1", "/", "p2"}], "]"}]], "Input",
+ CellChangeTimes->{{3.654330501919427*^9, 3.654330506913436*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "-", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["A", "4"], " ", 
+       SuperscriptBox["B", "2"], " ", 
+       SuperscriptBox[
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox["B", "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+          SuperscriptBox["Q", "2"]}], ")"}], "2"]}], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"Q", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], "+", 
+         RowBox[{
+          SuperscriptBox["A", "2"], " ", 
+          SuperscriptBox["B", "2"], " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{
+             SuperscriptBox["B", "2"], " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+            SuperscriptBox["Q", "2"]}], ")"}]}]}], ")"}]}]]}], 
+    ")"}]}]]], "Output",
+ CellChangeTimes->{3.654330507865037*^9, 3.654331014117776*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "p2", "]"}]], "Input",
+ CellChangeTimes->{{3.6543305194034796`*^9, 3.6543305232128863`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["A", "2"], " ", 
+  RowBox[{"(", 
+   RowBox[{"Q", "-", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["A", "4"], " ", 
+      SuperscriptBox["B", "2"], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox["B", "2"], " ", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+         SuperscriptBox["Q", "2"]}], ")"}], "2"]}], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"Q", " ", 
+         RowBox[{"(", 
+          RowBox[{
+           SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], "+", 
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{
+            SuperscriptBox["B", "2"], " ", 
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+           SuperscriptBox["Q", "2"]}], ")"}]}]}], ")"}]}]]}], 
+   ")"}]}]], "Output",
+ CellChangeTimes->{3.654330523571687*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["p2"], "Input",
+ CellChangeTimes->{{3.6543309287380753`*^9, 3.6543309298924775`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"]}], 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+   RowBox[{"Q", "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"]}], 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}]], "Output",
+ CellChangeTimes->{3.65433093110928*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Factor", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"q", "^", "2"}], "*", 
+    RowBox[{"a", "^", "2"}]}], "+", 
+   RowBox[{"q", "*", 
+    RowBox[{"b", "^", "2"}]}], "-", 
+   RowBox[{
+    RowBox[{"a", "^", "2"}], "*", 
+    RowBox[{"b", "^", "2"}]}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.6543345465064306`*^9, 3.6543345692767334`*^9}, {
+  3.654334607383913*^9, 3.654334607845939*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   RowBox[{"-", 
+    SuperscriptBox["a", "2"]}], " ", 
+   SuperscriptBox["b", "2"]}], "+", 
+  RowBox[{
+   SuperscriptBox["b", "2"], " ", "q"}], "+", 
+  RowBox[{
+   SuperscriptBox["a", "2"], " ", 
+   SuperscriptBox["q", "2"]}]}]], "Output",
+ CellChangeTimes->{3.6543345696147523`*^9, 3.6543346110221205`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["p1"], "Input",
+ CellChangeTimes->{{3.654334992689951*^9, 3.6543349927559547`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.654334994005026*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "p1", "]"}]], "Input",
+ CellChangeTimes->{{3.654335004893649*^9, 3.654335007749812*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["A", "2"], " ", 
+  RowBox[{"(", 
+   RowBox[{"Q", "-", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]], "Output",
+ CellChangeTimes->{3.6543350081858373`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "x_", "]"}]], "Input",
+ CellChangeTimes->{{3.6543351271116395`*^9, 3.654335142098497*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["x_", "2"]}], 
+   RowBox[{"Q", "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", "x_"}]}]]}]], "Output",
+ CellChangeTimes->{3.654335142537522*^9}]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"p", "[", "x_", "]"}], ":=", 
+  RowBox[{
+   RowBox[{"(", 
+    RowBox[{
+     FractionBox[
+      RowBox[{"B", "^", "2"}], 
+      RowBox[{"Q", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"A", "^", "2"}], "-", "1"}], ")"}]}]], "+", 
+     RowBox[{
+      RowBox[{"A", "^", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "2"}], "x"}], ")"}]}], 
+      RowBox[{"(", 
+       RowBox[{"1", "-", 
+        FractionBox[
+         RowBox[{"B", "^", "2"}], 
+         RowBox[{"Q", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "^", "2"}], "-", "1"}], ")"}]}]]}], ")"}]}]}], ")"}],
+    "^", 
+   RowBox[{"(", 
+    RowBox[{"-", "1"}], ")"}]}]}]], "Input",
+ CellChangeTimes->{{3.65433514949992*^9, 3.6543352427852554`*^9}}],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "0", "]"}]], "Input",
+ CellChangeTimes->{{3.65433524670848*^9, 3.6543352477165375`*^9}}],
+
+Cell[BoxData["1"], "Output",
+ CellChangeTimes->{3.654335248141562*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.6543352499876676`*^9, 3.6543352508617177`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "2"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543352512987423`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "2"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543352645404997`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "2", "]"}]], "Input",
+ CellChangeTimes->{{3.654335269481783*^9, 3.654335269869805*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "4"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543352703188305`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "4"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "4"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543352748750916`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "3", "]"}]], "Input",
+ CellChangeTimes->{{3.654335338602736*^9, 3.6543353398848095`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "6"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543353404268403`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "6"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "6"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"], "+", 
+      SuperscriptBox["A", "4"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543353433110056`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Factor", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"q", "^", "2"}], "*", 
+    RowBox[{"a", "^", "2"}]}], "-", 
+   RowBox[{"q", "*", 
+    RowBox[{"a", "^", "2"}], "*", 
+    RowBox[{"b", "^", "2"}]}], "-", 
+   RowBox[{
+    RowBox[{"a", "^", "2"}], "*", 
+    RowBox[{"b", "^", "2"}]}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.654335553458025*^9, 3.6543355721910963`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"-", 
+   SuperscriptBox["a", "2"]}], " ", 
+  RowBox[{"(", 
+   RowBox[{
+    SuperscriptBox["b", "2"], "+", 
+    RowBox[{
+     SuperscriptBox["b", "2"], " ", "q"}], "-", 
+    SuperscriptBox["q", "2"]}], ")"}]}]], "Output",
+ CellChangeTimes->{3.65433557260312*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["p1"], "Input",
+ CellChangeTimes->{{3.654335984103657*^9, 3.654335984527681*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.6543359858997593`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"1", "/", "p1"}]], "Input",
+ CellChangeTimes->{{3.654335988108886*^9, 3.654335990123001*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["B", "2"]}], 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.654335990968049*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["A", "2"], " ", 
+      SuperscriptBox["B", "2"]}], 
+     RowBox[{
+      SuperscriptBox["B", "2"], "+", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", "Q"}], ")"}]}], "+", 
+     SuperscriptBox["Q", "2"]}], ")"}]}]]], "Output",
+ CellChangeTimes->{3.654335992937162*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "2"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.654336007187977*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "0", "]"}]], "Input",
+ CellChangeTimes->{{3.654340267401272*^9, 3.6543402691073694`*^9}}],
+
+Cell[BoxData["1"], "Output",
+ CellChangeTimes->{3.6543402695133924`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.6543402707674637`*^9, 3.654340274158658*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "2"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543402745346794`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "2"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.654340277351841*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.6543402866623735`*^9, 3.654340287622428*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["x", "2"]}], 
+   RowBox[{"Q", "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", "x"}]}]]}]], "Output",
+ CellChangeTimes->{3.654340287936446*^9}]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"f", "[", "x_", "]"}], ":=", 
+  RowBox[{
+   RowBox[{"A", "*", "A", "*", "x"}], "-", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"A", "*", "B", "*", "x"}], ")"}], "^", "2"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"Q", "+", 
+       RowBox[{"B", "*", "B", "*", "x"}]}], ")"}]}], ")"}]}]}]], "Input",
+ CellChangeTimes->{{3.654340294488821*^9, 3.6543403419805374`*^9}}],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "0", "]"}]], "Input",
+ CellChangeTimes->{{3.6543403457247515`*^9, 3.654340346808813*^9}}],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.654340347299842*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.654340383911936*^9, 3.6543403843619614`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["A", "2"], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.6543403847349825`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  RowBox[{
+   SuperscriptBox["A", "2"], "-", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["B", "2"]}], 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}]]}], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543403921944094`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.654340477025261*^9, 3.6543404781283245`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "2"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543404784033403`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "2"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.654340481557521*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.654340547475291*^9, 3.6543405503824573`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "x"}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["x", "2"]}], 
+   RowBox[{"Q", "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", "x"}]}]]}]], "Output",
+ CellChangeTimes->{3.654340550678474*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", "x"}], "-", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["B", "2"], " ", 
+     SuperscriptBox["x", "2"]}], 
+    RowBox[{"Q", "+", 
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", "x"}]}]]}], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", "x"}], 
+  RowBox[{"Q", "+", 
+   RowBox[{
+    SuperscriptBox["B", "2"], " ", "x"}]}]]], "Output",
+ CellChangeTimes->{3.6543405542756796`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.6543406742925444`*^9, 3.654340683445068*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["A", "2"], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.654340683966098*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", 
+  RowBox[{
+   SuperscriptBox["A", "2"], "-", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["B", "2"]}], 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}]]}], "]"}]], "Input",
+ CellChangeTimes->{{3.6543406896424227`*^9, 3.654340690561475*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", 
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["A", "2"], "-", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["A", "2"], " ", 
+       SuperscriptBox["B", "2"]}], 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["A", "2"], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"]}], 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+   RowBox[{"Q", "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["A", "2"], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"]}], 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}]], "Output",
+ CellChangeTimes->{3.6543406911265073`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    RowBox[{"(", 
+     RowBox[{
+      SuperscriptBox["A", "2"], "-", 
+      FractionBox[
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", 
+        SuperscriptBox["B", "2"]}], 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}], "-", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["B", "2"], " ", 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["A", "2"], "-", 
+        FractionBox[
+         RowBox[{
+          SuperscriptBox["A", "2"], " ", 
+          SuperscriptBox["B", "2"]}], 
+         RowBox[{
+          SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+    RowBox[{"Q", "+", 
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["A", "2"], "-", 
+        FractionBox[
+         RowBox[{
+          SuperscriptBox["A", "2"], " ", 
+          SuperscriptBox["B", "2"]}], 
+         RowBox[{
+          SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}], 
+  "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "4"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543406983699217`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.654340735902068*^9, 3.654340738406212*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "2"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543407388712378`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "4"], " ", "Q"}], 
+   RowBox[{
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", 
+     SuperscriptBox["B", "2"]}], "+", "Q"}]], "]"}]], "Input",
+ CellChangeTimes->{{3.6543407783884983`*^9, 3.65434077929055*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "6"], " ", "Q"}], 
+   RowBox[{
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", 
+     SuperscriptBox["B", "2"]}], "+", "Q"}]], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "10"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["Q", "2"]}], 
+   RowBox[{
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", 
+        SuperscriptBox["B", "2"]}], "+", "Q"}], ")"}], "2"], " ", 
+    RowBox[{"(", 
+     RowBox[{"Q", "+", 
+      FractionBox[
+       RowBox[{
+        SuperscriptBox["A", "4"], " ", 
+        SuperscriptBox["B", "2"], " ", "Q"}], 
+       RowBox[{
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"1", "+", 
+           SuperscriptBox["A", "2"]}], ")"}], " ", 
+         SuperscriptBox["B", "2"]}], "+", "Q"}]]}], ")"}]}]]}]], "Output",
+ CellChangeTimes->{3.6543407796315694`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "6"], " ", "Q"}], 
+    RowBox[{
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", 
+      SuperscriptBox["B", "2"]}], "+", "Q"}]], "-", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "10"], " ", 
+     SuperscriptBox["B", "2"], " ", 
+     SuperscriptBox["Q", "2"]}], 
+    RowBox[{
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"1", "+", 
+           SuperscriptBox["A", "2"]}], ")"}], " ", 
+         SuperscriptBox["B", "2"]}], "+", "Q"}], ")"}], "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{"Q", "+", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "4"], " ", 
+         SuperscriptBox["B", "2"], " ", "Q"}], 
+        RowBox[{
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "+", 
+            SuperscriptBox["A", "2"]}], ")"}], " ", 
+          SuperscriptBox["B", "2"]}], "+", "Q"}]]}], ")"}]}]]}], 
+  "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "6"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"], "+", 
+      SuperscriptBox["A", "4"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543407819056997`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["p"], "Input",
+ CellChangeTimes->{3.6543408773791604`*^9}],
+
+Cell[BoxData["p"], "Output",
+ CellChangeTimes->{3.654340877852187*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.6543408789742517`*^9, 3.6543408807513533`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", 
+     RowBox[{
+      RowBox[{"-", "2"}], " ", "x"}]], " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], ")"}]}], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.654340881168377*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Manipulate", "[", 
+  RowBox[{
+   RowBox[{"Plot", "[", 
+    RowBox[{
+     FractionBox["1", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["A", 
+         RowBox[{
+          RowBox[{"-", "2"}], " ", "x"}]], " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "-", 
+          FractionBox[
+           SuperscriptBox["B", "2"], 
+           RowBox[{
+            RowBox[{"(", 
+             RowBox[{
+              RowBox[{"-", "1"}], "+", 
+              SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], ")"}]}], "+", 
+       FractionBox[
+        SuperscriptBox["B", "2"], 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], ",", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", 
+       RowBox[{"-", "144.63381289171963`"}], ",", 
+       RowBox[{"-", "103.44408519105224`"}]}], "}"}]}], "]"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"A", ",", "257.403134806215`", ",", "315.65428753019864`"}], 
+    "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"B", ",", 
+     RowBox[{"-", "2"}], ",", "2"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"Q", ",", 
+     RowBox[{"-", "2"}], ",", "2"}], "}"}]}], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`A$$ = 
+    257.403134806215, $CellContext`B$$ = -2, $CellContext`Q$$ = -2, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{
+      Hold[$CellContext`A$$], 257.403134806215, 315.65428753019864`}, {
+      Hold[$CellContext`B$$], -2, 2}, {
+      Hold[$CellContext`Q$$], -2, 2}}, Typeset`size$$ = {944., {269., 316.}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = 
+    True, $CellContext`A$823262$$ = 0, $CellContext`B$823267$$ = 
+    0, $CellContext`Q$823268$$ = 0}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`A$$ = 
+        257.403134806215, $CellContext`B$$ = -2, $CellContext`Q$$ = -2}, 
+      "ControllerVariables" :> {
+        Hold[$CellContext`A$$, $CellContext`A$823262$$, 0], 
+        Hold[$CellContext`B$$, $CellContext`B$823267$$, 0], 
+        Hold[$CellContext`Q$$, $CellContext`Q$823268$$, 0]}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$}, "Body" :> 
+      Plot[1/($CellContext`A$$^((-2) $CellContext`x) (
+          1 - $CellContext`B$$^2/((-1 + $CellContext`A$$^2) \
+$CellContext`Q$$)) + $CellContext`B$$^2/((-1 + $CellContext`A$$^2) \
+$CellContext`Q$$)), {$CellContext`x, -144.63381289171963`, \
+-103.44408519105224`}], 
+      "Specifications" :> {{$CellContext`A$$, 257.403134806215, 
+         315.65428753019864`}, {$CellContext`B$$, -2, 
+         2}, {$CellContext`Q$$, -2, 2}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{1077., {494., 511.}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{3.6543408864966817`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"FullSimplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    RowBox[{
+     SuperscriptBox["A", 
+      RowBox[{
+       RowBox[{"-", "2"}], " ", "x"}]], " ", 
+     RowBox[{"(", 
+      RowBox[{"1", "-", 
+       FractionBox[
+        SuperscriptBox["B", "2"], 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "1"}], "+", 
+           SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], ")"}]}], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ CellChangeTimes->{{3.6543409036386623`*^9, 3.654340906853846*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", 
+    RowBox[{"2", " ", "x"}]], " ", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{"-", "1"}], "+", 
+     SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["A", 
+       RowBox[{"2", " ", "x"}]]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"-", "1"}], "+", 
+      SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]}]]], "Output",
+ CellChangeTimes->{3.6543409073828764`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "6"], " ", "Q"}], 
+   RowBox[{
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["A", "2"], "+", 
+       SuperscriptBox["A", "4"]}], ")"}], " ", 
+     SuperscriptBox["B", "2"]}], "+", "Q"}]], "]"}]], "Input",
+ CellChangeTimes->{{3.6543409551446085`*^9, 3.6543409562506714`*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "8"], " ", "Q"}], 
+   RowBox[{
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"1", "+", 
+       SuperscriptBox["A", "2"], "+", 
+       SuperscriptBox["A", "4"]}], ")"}], " ", 
+     SuperscriptBox["B", "2"]}], "+", "Q"}]], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "14"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["Q", "2"]}], 
+   RowBox[{
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          SuperscriptBox["A", "2"], "+", 
+          SuperscriptBox["A", "4"]}], ")"}], " ", 
+        SuperscriptBox["B", "2"]}], "+", "Q"}], ")"}], "2"], " ", 
+    RowBox[{"(", 
+     RowBox[{"Q", "+", 
+      FractionBox[
+       RowBox[{
+        SuperscriptBox["A", "6"], " ", 
+        SuperscriptBox["B", "2"], " ", "Q"}], 
+       RowBox[{
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"1", "+", 
+           SuperscriptBox["A", "2"], "+", 
+           SuperscriptBox["A", "4"]}], ")"}], " ", 
+         SuperscriptBox["B", "2"]}], "+", "Q"}]]}], ")"}]}]]}]], "Output",
+ CellChangeTimes->{3.6543409568877077`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "8"], " ", "Q"}], 
+    RowBox[{
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        SuperscriptBox["A", "2"], "+", 
+        SuperscriptBox["A", "4"]}], ")"}], " ", 
+      SuperscriptBox["B", "2"]}], "+", "Q"}]], "-", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "14"], " ", 
+     SuperscriptBox["B", "2"], " ", 
+     SuperscriptBox["Q", "2"]}], 
+    RowBox[{
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"1", "+", 
+           SuperscriptBox["A", "2"], "+", 
+           SuperscriptBox["A", "4"]}], ")"}], " ", 
+         SuperscriptBox["B", "2"]}], "+", "Q"}], ")"}], "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{"Q", "+", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "6"], " ", 
+         SuperscriptBox["B", "2"], " ", "Q"}], 
+        RowBox[{
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "+", 
+            SuperscriptBox["A", "2"], "+", 
+            SuperscriptBox["A", "4"]}], ")"}], " ", 
+          SuperscriptBox["B", "2"]}], "+", "Q"}]]}], ")"}]}]]}], 
+  "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "8"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"], "+", 
+      SuperscriptBox["A", "4"], "+", 
+      SuperscriptBox["A", "6"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543409594258533`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"1", "+", 
+  RowBox[{"A", "^", "2"}], "+", 
+  RowBox[{"A", "^", "4"}], "+", 
+  RowBox[{"A", "^", "6"}]}]], "Input",
+ CellChangeTimes->{{3.6543410631147833`*^9, 3.6543410712472486`*^9}}],
+
+Cell[BoxData[
+ RowBox[{"1", "+", 
+  SuperscriptBox["A", "2"], "+", 
+  SuperscriptBox["A", "4"], "+", 
+  SuperscriptBox["A", "6"]}]], "Output",
+ CellChangeTimes->{3.6543410716612725`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Factor", "[", 
+  RowBox[{"1", "+", 
+   SuperscriptBox["A", "2"], "+", 
+   SuperscriptBox["A", "4"], "+", 
+   RowBox[{"A", "^", "6"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.6543411903330603`*^9, 3.6543412138184032`*^9}},
+ NumberMarks->False],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(", 
+   RowBox[{"1", "+", 
+    SuperscriptBox["A", "2"]}], ")"}], " ", 
+  RowBox[{"(", 
+   RowBox[{"1", "+", 
+    SuperscriptBox["A", "4"]}], ")"}]}]], "Output",
+ CellChangeTimes->{
+  3.654341074814453*^9, {3.6543411922071676`*^9, 3.6543412143364334`*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Factor", "[", 
+  RowBox[{"1", "+", 
+   SuperscriptBox["A", "2"], "+", 
+   SuperscriptBox["A", "4"]}], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(", 
+   RowBox[{"1", "-", "A", "+", 
+    SuperscriptBox["A", "2"]}], ")"}], " ", 
+  RowBox[{"(", 
+   RowBox[{"1", "+", "A", "+", 
+    SuperscriptBox["A", "2"]}], ")"}]}]], "Output",
+ CellChangeTimes->{3.654341197528472*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", 
+  RowBox[{"f", "[", "1", "]"}], "]"}]], "Input",
+ CellChangeTimes->{{3.6543429364349318`*^9, 3.654342937896015*^9}, {
+  3.6543429760922*^9, 3.654342977300269*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", 
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["A", "2"], "-", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["A", "2"], " ", 
+       SuperscriptBox["B", "2"]}], 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["A", "2"], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"]}], 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+   RowBox[{"Q", "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["A", "2"], "-", 
+       FractionBox[
+        RowBox[{
+         SuperscriptBox["A", "2"], " ", 
+         SuperscriptBox["B", "2"]}], 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}]], "Output",
+ CellChangeTimes->{3.654342938214033*^9, 3.6543429779523063`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    RowBox[{"(", 
+     RowBox[{
+      SuperscriptBox["A", "2"], "-", 
+      FractionBox[
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", 
+        SuperscriptBox["B", "2"]}], 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}], "-", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["B", "2"], " ", 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["A", "2"], "-", 
+        FractionBox[
+         RowBox[{
+          SuperscriptBox["A", "2"], " ", 
+          SuperscriptBox["B", "2"]}], 
+         RowBox[{
+          SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}], "2"]}], 
+    RowBox[{"Q", "+", 
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["A", "2"], "-", 
+        FractionBox[
+         RowBox[{
+          SuperscriptBox["A", "2"], " ", 
+          SuperscriptBox["B", "2"]}], 
+         RowBox[{
+          SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]}]]}], 
+  "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "4"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543429812814965`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.654342946614514*^9, 3.654342948541624*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", 
+     RowBox[{
+      RowBox[{"-", "2"}], " ", "x"}]], " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], ")"}]}], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543429489136453`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "0", "]"}]], "Input",
+ CellChangeTimes->{{3.654342950659745*^9, 3.6543429531058855`*^9}}],
+
+Cell[BoxData["1"], "Output",
+ CellChangeTimes->{3.6543429535369096`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.6543431082187567`*^9, 3.654343108760788*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["A", "2"], "-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"]}], 
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.6543431091698112`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"FullSimplify", "[", 
+  RowBox[{"f", "[", 
+   RowBox[{"1", "/", 
+    RowBox[{"f", "[", "1", "]"}]}], "]"}], "]"}]], "Input",
+ CellChangeTimes->{{3.6543431123209915`*^9, 3.654343137101409*^9}, {
+  3.654343173167472*^9, 3.654343175198588*^9}, {3.6543432165899553`*^9, 
+  3.654343217056982*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+  RowBox[{
+   SuperscriptBox["B", "4"], "+", 
+   RowBox[{
+    SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["Q", "2"]}]}]]], "Output",
+ CellChangeTimes->{{3.6543431221005507`*^9, 3.654343139729559*^9}, 
+   3.654343175893628*^9, 3.6543432173549995`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"FullSimplify", "[", 
+  RowBox[{"f", "[", 
+   RowBox[{"1", "/", 
+    RowBox[{"f", "[", 
+     RowBox[{"1", "/", 
+      RowBox[{"f", "[", "1", "]"}]}], "]"}]}], "]"}], "]"}]], "Input",
+ CellChangeTimes->{{3.6543431976358714`*^9, 3.6543432329028883`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "4"], "+", 
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+     RowBox[{
+      SuperscriptBox["A", "2"], " ", 
+      SuperscriptBox["Q", "2"]}]}], ")"}]}], 
+  RowBox[{
+   SuperscriptBox["B", "6"], "+", 
+   RowBox[{
+    SuperscriptBox["B", "4"], " ", "Q"}], "+", 
+   RowBox[{"2", " ", 
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["Q", "2"]}], "+", 
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["Q", "3"]}]}]]], "Output",
+ CellChangeTimes->{{3.6543432020581245`*^9, 3.654343233497923*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p1", "=", 
+  RowBox[{"f", "[", "1", "]"}]}]], "Input",
+ CellChangeTimes->{{3.6543432719101195`*^9, 3.6543432727621684`*^9}, {
+  3.6543433545798483`*^9, 3.6543433591501093`*^9}}],
+
+Cell[BoxData[
+ RowBox[{"f", "[", "1", "]"}]], "Output",
+ CellChangeTimes->{3.6543433596571383`*^9, 3.654343392355009*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p2", "=", 
+  RowBox[{"f", "[", 
+   RowBox[{"1", "/", "p1"}], "]"}]}]], "Input",
+ CellChangeTimes->{{3.6543433624833*^9, 3.65434336824463*^9}}],
+
+Cell[BoxData[
+ RowBox[{"f", "[", 
+  FractionBox["1", "p1"], "]"}]], "Output",
+ CellChangeTimes->{{3.6543433688906665`*^9, 3.6543433885767927`*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "p2", "]"}]], "Input",
+ CellChangeTimes->{{3.654343379998302*^9, 3.654343380928355*^9}},
+ NumberMarks->False],
+
+Cell[BoxData["p2"], "Output",
+ CellChangeTimes->{{3.654343372392867*^9, 3.654343381915412*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.654343396189228*^9, 3.6543433969872737`*^9}}],
+
+Cell[BoxData[
+ RowBox[{"f", "[", "1", "]"}]], "Output",
+ CellChangeTimes->{3.6543433973232927`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.654343399691428*^9, 3.654343400754489*^9}}],
+
+Cell[BoxData[
+ RowBox[{"f", "[", "x", "]"}]], "Output",
+ CellChangeTimes->{3.6543434010255046`*^9}]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"f", "[", "x_", "]"}], ":=", 
+  RowBox[{
+   RowBox[{"A", "^", "2"}], "*", "Q", "*", 
+   RowBox[{"x", "/", 
+    RowBox[{"(", 
+     RowBox[{"Q", "+", 
+      RowBox[{
+       RowBox[{"B", "^", "2"}], "*", "x"}]}], ")"}]}]}]}]], "Input",
+ CellChangeTimes->{{3.6543434044767017`*^9, 3.65434342944213*^9}}],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.6543434309962187`*^9, 3.654343431417243*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543434317912645`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"1", "/", 
+  RowBox[{"f", "[", "1", "]"}]}]], "Input",
+ CellChangeTimes->{{3.654343449639285*^9, 3.654343452592454*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543434529974775`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f0", "=", "1"}]], "Input",
+ CellChangeTimes->{{3.654343476087798*^9, 3.654343477575883*^9}}],
+
+Cell[BoxData["1"], "Output",
+ CellChangeTimes->{3.654343478198919*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f1", "=", 
+  RowBox[{"f", "[", "f0", "]"}]}]], "Input",
+ CellChangeTimes->{{3.6543434820751405`*^9, 3.654343485822355*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543434862243776`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f2", "=", 
+  RowBox[{"f", "[", 
+   RowBox[{"1", "/", "f1"}], "]"}]}]], "Input",
+ CellChangeTimes->{{3.6543434882504935`*^9, 3.654343501934276*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{"Q", "+", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{{3.6543434934867935`*^9, 3.654343502580313*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "f2", "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", 
+     FractionBox[
+      SuperscriptBox["B", "4"], "Q"]}], 
+    SuperscriptBox["A", "2"]], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543435046074295`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "f2", "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "4"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.654343497165004*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f2", "=", 
+  RowBox[{"f", "[", 
+   RowBox[{"1", "/", "f1"}], "]"}]}]], "Input",
+ CellChangeTimes->{{3.6543435121378603`*^9, 3.6543435196682906`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{"Q", "+", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543435207013493`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "f2", "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", 
+     FractionBox[
+      SuperscriptBox["B", "4"], "Q"]}], 
+    SuperscriptBox["A", "2"]], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543435237265224`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Expand", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}], 
+   RowBox[{
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "2"], "+", 
+      FractionBox[
+       SuperscriptBox["B", "4"], "Q"]}], 
+     SuperscriptBox["A", "2"]], "+", "Q"}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ RowBox[{
+  FractionBox[
+   SuperscriptBox["B", "2"], 
+   RowBox[{
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "2"], "+", 
+      FractionBox[
+       SuperscriptBox["B", "4"], "Q"]}], 
+     SuperscriptBox["A", "2"]], "+", "Q"}]], "+", 
+  FractionBox["Q", 
+   RowBox[{
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "2"], "+", 
+      FractionBox[
+       SuperscriptBox["B", "4"], "Q"]}], 
+     SuperscriptBox["A", "2"]], "+", "Q"}]]}]], "Output",
+ CellChangeTimes->{3.654343534069114*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  RowBox[{
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", 
+       FractionBox[
+        SuperscriptBox["B", "4"], "Q"]}], 
+      SuperscriptBox["A", "2"]], "+", "Q"}]], "+", 
+   FractionBox["Q", 
+    RowBox[{
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", 
+       FractionBox[
+        SuperscriptBox["B", "4"], "Q"]}], 
+      SuperscriptBox["A", "2"]], "+", "Q"}]]}], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+  RowBox[{
+   SuperscriptBox["B", "4"], "+", 
+   RowBox[{
+    SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["Q", "2"]}]}]]], "Output",
+ CellChangeTimes->{3.654343538606374*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f3", "=", 
+  RowBox[{"f", "[", 
+   RowBox[{"1", "/", "f2"}], "]"}]}]], "Input",
+ CellChangeTimes->{{3.654343544714723*^9, 3.6543435508400736`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "+", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "2"], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+      RowBox[{
+       SuperscriptBox["A", "2"], " ", "Q"}]]}], ")"}]}], 
+  RowBox[{
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "+", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "2"], " ", 
+       RowBox[{"(", 
+        RowBox[{"Q", "+", 
+         FractionBox[
+          RowBox[{
+           SuperscriptBox["B", "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+          RowBox[{
+           SuperscriptBox["A", "2"], " ", "Q"}]]}], ")"}]}], 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]]], "Output",
+ CellChangeTimes->{3.6543435512620974`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "f3", "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "4"], "+", 
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+     RowBox[{
+      SuperscriptBox["A", "2"], " ", 
+      SuperscriptBox["Q", "2"]}]}], ")"}]}], 
+  RowBox[{
+   SuperscriptBox["B", "6"], "+", 
+   RowBox[{
+    SuperscriptBox["B", "4"], " ", "Q"}], "+", 
+   RowBox[{"2", " ", 
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["Q", "2"]}], "+", 
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["Q", "3"]}]}]]], "Output",
+ CellChangeTimes->{3.6543435556933513`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Factor", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", "Q", " ", 
+    RowBox[{"(", 
+     RowBox[{
+      SuperscriptBox["B", "4"], "+", 
+      RowBox[{
+       SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+      RowBox[{
+       SuperscriptBox["A", "2"], " ", 
+       SuperscriptBox["Q", "2"]}]}], ")"}]}], 
+   RowBox[{
+    SuperscriptBox["B", "6"], "+", 
+    RowBox[{
+     SuperscriptBox["B", "4"], " ", "Q"}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["B", "2"], " ", 
+     SuperscriptBox["Q", "2"]}], "+", 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["Q", "3"]}]}]], "]"}]], "Input",
+ CellChangeTimes->{{3.6543436089903994`*^9, 3.6543436340468326`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "4"], "+", 
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+     RowBox[{
+      SuperscriptBox["A", "2"], " ", 
+      SuperscriptBox["Q", "2"]}]}], ")"}]}], 
+  RowBox[{
+   SuperscriptBox["B", "6"], "+", 
+   RowBox[{
+    SuperscriptBox["B", "4"], " ", "Q"}], "+", 
+   RowBox[{"2", " ", 
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["Q", "2"]}], "+", 
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["Q", "3"]}]}]]], "Output",
+ CellChangeTimes->{{3.654343610900509*^9, 3.6543436352108994`*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Factor", "[", 
+  RowBox[{
+   SuperscriptBox["B", "6"], "+", 
+   RowBox[{
+    SuperscriptBox["B", "4"], " ", "Q"}], "+", 
+   RowBox[{"2", " ", 
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["Q", "2"]}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.6543436463205347`*^9, 3.654343654899025*^9}}],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["B", "2"], " ", 
+  RowBox[{"(", 
+   RowBox[{
+    SuperscriptBox["B", "4"], "+", 
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["A", "2"], " ", 
+     SuperscriptBox["Q", "2"]}]}], ")"}]}]], "Output",
+ CellChangeTimes->{{3.654343647954628*^9, 3.654343655364052*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f2"], "Input",
+ CellChangeTimes->{{3.654343696224389*^9, 3.6543436985555224`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{"Q", "+", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543436989395447`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"FullSimplify", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}], 
+   RowBox[{"Q", "+", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+     RowBox[{
+      SuperscriptBox["A", "2"], " ", "Q"}]]}]], "]"}]], "Input",
+ CellChangeTimes->{{3.6543437050048914`*^9, 3.654343705557923*^9}},
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", 
+     FractionBox[
+      SuperscriptBox["B", "4"], "Q"]}], 
+    SuperscriptBox["A", "2"]], "+", "Q"}]]], "Output",
+ CellChangeTimes->{{3.654343701240676*^9, 3.654343705840939*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ExpandDenominator", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}], 
+   RowBox[{
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "2"], "+", 
+      FractionBox[
+       SuperscriptBox["B", "4"], "Q"]}], 
+     SuperscriptBox["A", "2"]], "+", "Q"}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    SuperscriptBox["A", "2"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "4"], 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}]], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.654343714484433*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f3"], "Input",
+ CellChangeTimes->{{3.6543438221325903`*^9, 3.654343822667621*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "+", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "2"], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+      RowBox[{
+       SuperscriptBox["A", "2"], " ", "Q"}]]}], ")"}]}], 
+  RowBox[{
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "+", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "2"], " ", 
+       RowBox[{"(", 
+        RowBox[{"Q", "+", 
+         FractionBox[
+          RowBox[{
+           SuperscriptBox["B", "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+          RowBox[{
+           SuperscriptBox["A", "2"], " ", "Q"}]]}], ")"}]}], 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]]], "Output",
+ CellChangeTimes->{3.6543438230906453`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", "Q", " ", 
+    RowBox[{"(", 
+     RowBox[{"Q", "+", 
+      FractionBox[
+       RowBox[{
+        SuperscriptBox["B", "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", "Q"}]]}], ")"}]}], 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+    RowBox[{"(", 
+     RowBox[{"Q", "+", 
+      FractionBox[
+       RowBox[{
+        SuperscriptBox["B", "2"], " ", 
+        RowBox[{"(", 
+         RowBox[{"Q", "+", 
+          FractionBox[
+           RowBox[{
+            SuperscriptBox["B", "2"], " ", 
+            RowBox[{"(", 
+             RowBox[{
+              SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+           RowBox[{
+            SuperscriptBox["A", "2"], " ", "Q"}]]}], ")"}]}], 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "4"], "+", 
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+     RowBox[{
+      SuperscriptBox["A", "2"], " ", 
+      SuperscriptBox["Q", "2"]}]}], ")"}]}], 
+  RowBox[{
+   SuperscriptBox["B", "6"], "+", 
+   RowBox[{
+    SuperscriptBox["B", "4"], " ", "Q"}], "+", 
+   RowBox[{"2", " ", 
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["B", "2"], " ", 
+    SuperscriptBox["Q", "2"]}], "+", 
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["Q", "3"]}]}]]], "Output",
+ CellChangeTimes->{3.6543438263308306`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f2"], "Input",
+ CellChangeTimes->{{3.654343855180481*^9, 3.6543438554024935`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{"Q", "+", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543438557565136`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}], 
+   RowBox[{"Q", "+", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+     RowBox[{
+      SuperscriptBox["A", "2"], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", 
+     FractionBox[
+      SuperscriptBox["B", "4"], "Q"]}], 
+    SuperscriptBox["A", "2"]], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.65434385831966*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f1"], "Input",
+ CellChangeTimes->{{3.654343869695311*^9, 3.6543438699153233`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.654343870311346*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f2", "=", 
+  RowBox[{"f", "[", 
+   RowBox[{"1", "/", 
+    RowBox[{"f", "[", "1", "]"}]}], "]"}]}]], "Input",
+ CellChangeTimes->{{3.654343872512472*^9, 3.6543438773827505`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{"Q", "+", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.654343877777773*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "f2", "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", 
+     FractionBox[
+      SuperscriptBox["B", "4"], "Q"]}], 
+    SuperscriptBox["A", "2"]], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.654343882700055*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f0"], "Input",
+ CellChangeTimes->{{3.6543439514739885`*^9, 3.6543439516689997`*^9}}],
+
+Cell[BoxData["1"], "Output",
+ CellChangeTimes->{3.6543439520860233`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f1"], "Input",
+ CellChangeTimes->{{3.654343952885069*^9, 3.6543439530950813`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.654343953906128*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f2"], "Input",
+ CellChangeTimes->{{3.6543439560252485`*^9, 3.6543439563742685`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{"Q", "+", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543439571433125`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f3"], "Input",
+ CellChangeTimes->{{3.6543439583973846`*^9, 3.654343958633398*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "+", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "2"], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+      RowBox[{
+       SuperscriptBox["A", "2"], " ", "Q"}]]}], ")"}]}], 
+  RowBox[{
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "+", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "2"], " ", 
+       RowBox[{"(", 
+        RowBox[{"Q", "+", 
+         FractionBox[
+          RowBox[{
+           SuperscriptBox["B", "2"], " ", 
+           RowBox[{"(", 
+            RowBox[{
+             SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+          RowBox[{
+           SuperscriptBox["A", "2"], " ", "Q"}]]}], ")"}]}], 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]]], "Output",
+ CellChangeTimes->{3.654343958996419*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f4", "=", 
+  RowBox[{"f", "[", 
+   RowBox[{"1", "/", 
+    RowBox[{"f", "[", "3", "]"}]}], "]"}]}]], "Input",
+ CellChangeTimes->{{3.654343994494449*^9, 3.6543440022278914`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   RowBox[{"3", " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}], 
+  RowBox[{"3", " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "+", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["B", "2"], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"3", " ", 
+          SuperscriptBox["B", "2"]}], "+", "Q"}], ")"}]}], 
+      RowBox[{"3", " ", 
+       SuperscriptBox["A", "2"], " ", "Q"}]]}], ")"}]}]]], "Output",
+ CellChangeTimes->{{3.6543439956105127`*^9, 3.654344002519908*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", "f4", "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{"3", " ", 
+      SuperscriptBox["B", "2"]}], "+", "Q"}], ")"}]}], 
+  RowBox[{
+   RowBox[{"3", " ", 
+    SuperscriptBox["B", "4"]}], "+", 
+   RowBox[{
+    SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+   RowBox[{"3", " ", 
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["Q", "2"]}]}]]], "Output",
+ CellChangeTimes->{3.654344005898101*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.6543441872204723`*^9, 3.65434418787251*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", "x"}], 
+  RowBox[{"Q", "+", 
+   RowBox[{
+    SuperscriptBox["B", "2"], " ", "x"}]}]]], "Output",
+ CellChangeTimes->{3.65434418822653*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "0", "]"}]], "Input",
+ CellChangeTimes->{{3.6543441957279587`*^9, 3.6543441970980372`*^9}}],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.6543441974630585`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.654344200483231*^9, 3.6543442014592867`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543442032233877`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f2"], "Input",
+ CellChangeTimes->{{3.6543442311979876`*^9, 3.65434423176202*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{"Q", "+", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543442321500425`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Cancel", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}], 
+   RowBox[{"Q", "+", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+     RowBox[{
+      SuperscriptBox["A", "2"], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", 
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+  RowBox[{
+   SuperscriptBox["B", "4"], "+", 
+   RowBox[{
+    SuperscriptBox["B", "2"], " ", "Q"}], "+", 
+   RowBox[{
+    SuperscriptBox["A", "2"], " ", 
+    SuperscriptBox["Q", "2"]}]}]]], "Output",
+ CellChangeTimes->{3.6543442372133317`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "0", "]"}]], "Input",
+ CellChangeTimes->{{3.654344454185742*^9, 3.654344456646883*^9}}],
+
+Cell[BoxData[
+ RowBox[{"p", "[", "0", "]"}]], "Output",
+ CellChangeTimes->{3.6543444569038973`*^9}]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"p", "[", "x_", "]"}], ":=", 
+  RowBox[{
+   RowBox[{"(", 
+    RowBox[{
+     FractionBox[
+      RowBox[{"B", "^", "2"}], 
+      RowBox[{"Q", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"A", "^", "2"}], "-", "1"}], ")"}]}]], "+", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "-", 
+        FractionBox[
+         RowBox[{"B", "^", "2"}], 
+         RowBox[{"Q", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"A", "^", "2"}], "-", "1"}], ")"}]}]]}], ")"}], 
+      RowBox[{"A", "^", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "2"}], "x"}], ")"}]}]}]}], ")"}], "^", 
+   RowBox[{"(", 
+    RowBox[{"-", "1"}], ")"}]}]}]], "Input",
+ CellChangeTimes->{{3.6543444614601583`*^9, 3.654344545516966*^9}}],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Function", "[", 
+  RowBox[{"x", ",", 
+   FractionBox["1", 
+    RowBox[{
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{"Q", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["A", "2"], "-", "1"}], ")"}]}]], "+", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "-", 
+        FractionBox[
+         SuperscriptBox["B", "2"], 
+         RowBox[{"Q", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            SuperscriptBox["A", "2"], "-", "1"}], ")"}]}]]}], ")"}], " ", 
+      SuperscriptBox["A", 
+       RowBox[{
+        RowBox[{"-", "2"}], " ", "x"}]]}]}]]}], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ RowBox[{"Function", "[", 
+  RowBox[{"x", ",", 
+   FractionBox["1", 
+    RowBox[{
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{"Q", " ", 
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["A", "2"], "-", "1"}], ")"}]}]], "+", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "-", 
+        FractionBox[
+         SuperscriptBox["B", "2"], 
+         RowBox[{"Q", " ", 
+          RowBox[{"(", 
+           RowBox[{
+            SuperscriptBox["A", "2"], "-", "1"}], ")"}]}]]}], ")"}], " ", 
+      SuperscriptBox["A", 
+       RowBox[{
+        RowBox[{"-", "2"}], " ", "x"}]]}]}]]}], "]"}]], "Output",
+ CellChangeTimes->{3.6543445528193836`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.6543445577926683`*^9, 3.6543445584327044`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", 
+     RowBox[{
+      RowBox[{"-", "2"}], " ", "x"}]], " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], ")"}]}], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.654344558817726*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "0", "]"}]], "Input",
+ CellChangeTimes->{{3.654344561224864*^9, 3.6543445632839823`*^9}}],
+
+Cell[BoxData["1"], "Output",
+ CellChangeTimes->{3.6543445637880106`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.654344565161089*^9, 3.6543445658171268`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "2"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.654344566169147*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "2"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543445683242702`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.654344595317814*^9, 3.6543445957658396`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", 
+     RowBox[{
+      RowBox[{"-", "2"}], " ", "x"}]], " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], ")"}]}], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543445963218718`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.6543446175940886`*^9, 3.654344618105118*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "2"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543446185171413`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "2"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543446204502516`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "2", "]"}]], "Input",
+ CellChangeTimes->{{3.654344725378253*^9, 3.6543447258162785`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "4"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.654344726178299*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "4"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "4"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.65434472811541*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.654345326276623*^9, 3.6543453267716513`*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", "x"}], 
+  RowBox[{"Q", "+", 
+   RowBox[{
+    SuperscriptBox["B", "2"], " ", "x"}]}]]], "Output",
+ CellChangeTimes->{3.65434532710467*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.654348706618967*^9, 3.6543487080570498`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   RowBox[{
+    SuperscriptBox["A", 
+     RowBox[{
+      RowBox[{"-", "2"}], " ", "x"}]], " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], ")"}]}], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543487084120693`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.6543487124372997`*^9, 3.654348713255347*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "2"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.654348713748375*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "2"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543487165675364`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"p", "[", "4", "]"}]], "Input",
+ CellChangeTimes->{{3.6543487200007324`*^9, 3.6543487220828514`*^9}}],
+
+Cell[BoxData[
+ FractionBox["1", 
+  RowBox[{
+   FractionBox[
+    RowBox[{"1", "-", 
+     FractionBox[
+      SuperscriptBox["B", "2"], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+    SuperscriptBox["A", "8"]], "+", 
+   FractionBox[
+    SuperscriptBox["B", "2"], 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", 
+       SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543487234419293`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox["1", 
+   RowBox[{
+    FractionBox[
+     RowBox[{"1", "-", 
+      FractionBox[
+       SuperscriptBox["B", "2"], 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}], 
+     SuperscriptBox["A", "8"]], "+", 
+    FractionBox[
+     SuperscriptBox["B", "2"], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", 
+        SuperscriptBox["A", "2"]}], ")"}], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "8"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"], "+", 
+      SuperscriptBox["A", "4"], "+", 
+      SuperscriptBox["A", "6"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543487275941668`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["f2"], "Input",
+ CellChangeTimes->{{3.654349010645356*^9, 3.654349010846368*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{"Q", "+", 
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+    RowBox[{
+     SuperscriptBox["A", "2"], " ", "Q"}]]}]]], "Output",
+ CellChangeTimes->{3.6543490112283897`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["B", "2"], "+", "Q"}], 
+   RowBox[{"Q", "+", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["B", "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}], ")"}]}], 
+     RowBox[{
+      SuperscriptBox["A", "2"], " ", "Q"}]]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}], 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", 
+     FractionBox[
+      SuperscriptBox["B", "4"], "Q"]}], 
+    SuperscriptBox["A", "2"]], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543490137935367`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "x", "]"}]], "Input",
+ CellChangeTimes->{{3.6543490188608265`*^9, 3.654349019506863*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q", " ", "x"}], 
+  RowBox[{"Q", "+", 
+   RowBox[{
+    SuperscriptBox["B", "2"], " ", "x"}]}]]], "Output",
+ CellChangeTimes->{3.654349019831882*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", "1", "]"}]], "Input",
+ CellChangeTimes->{{3.6543490216229844`*^9, 3.654349023361084*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "2"], " ", "Q"}], 
+  RowBox[{
+   SuperscriptBox["B", "2"], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.654349023655101*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"f", "[", 
+  RowBox[{"f", "[", "1", "]"}], "]"}]], "Input",
+ CellChangeTimes->{{3.654349024745163*^9, 3.654349026514264*^9}}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "4"], " ", 
+   SuperscriptBox["Q", "2"]}], 
+  RowBox[{
+   RowBox[{"(", 
+    RowBox[{
+     SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+   RowBox[{"(", 
+    RowBox[{"Q", "+", 
+     FractionBox[
+      RowBox[{
+       SuperscriptBox["A", "2"], " ", 
+       SuperscriptBox["B", "2"], " ", "Q"}], 
+      RowBox[{
+       SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]]], "Output",
+ CellChangeTimes->{3.6543490269252872`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Simplify", "[", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox["A", "4"], " ", 
+    SuperscriptBox["Q", "2"]}], 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      SuperscriptBox["B", "2"], "+", "Q"}], ")"}], " ", 
+    RowBox[{"(", 
+     RowBox[{"Q", "+", 
+      FractionBox[
+       RowBox[{
+        SuperscriptBox["A", "2"], " ", 
+        SuperscriptBox["B", "2"], " ", "Q"}], 
+       RowBox[{
+        SuperscriptBox["B", "2"], "+", "Q"}]]}], ")"}]}]], "]"}]], "Input",
+ NumberMarks->False],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox["A", "4"], " ", "Q"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      SuperscriptBox["A", "2"]}], ")"}], " ", 
+    SuperscriptBox["B", "2"]}], "+", "Q"}]]], "Output",
+ CellChangeTimes->{3.6543490291854167`*^9}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  UnderoverscriptBox["\[Sum]", 
+   RowBox[{"x", "=", "0"}], 
+   RowBox[{"s", "-", "1"}]], 
+  RowBox[{"A", "^", 
+   RowBox[{"(", 
+    RowBox[{"2", "x"}], ")"}]}]}]], "Input",
+ CellChangeTimes->{{3.654349277222604*^9, 3.654349287665201*^9}, 
+   3.654349326825441*^9}],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   RowBox[{"-", "1"}], "+", 
+   SuperscriptBox["A", 
+    RowBox[{"2", " ", "s"}]]}], 
+  RowBox[{
+   RowBox[{"-", "1"}], "+", 
+   SuperscriptBox["A", "2"]}]]], "Output",
+ CellChangeTimes->{3.654349288422244*^9, 3.6543493274804783`*^9}]
+}, Open  ]]
+},
+WindowSize->{1366, 726},
+WindowMargins->{{-8, Automatic}, {Automatic, -8}},
+Magnification:>3. Inherited,
+FrontEndVersion->"10.0 for Microsoft Windows (64-bit) (September 9, 2014)",
+StyleDefinitions->"Default.nb"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 167, 3, 129, "Input"],
+Cell[750, 27, 215, 7, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1002, 39, 135, 2, 129, "Input"],
+Cell[1140, 43, 244, 9, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1421, 57, 126, 2, 129, "Input"],
+Cell[1550, 61, 627, 18, 163, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2214, 84, 221, 4, 129, "Input"],
+Cell[2438, 90, 70, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2545, 96, 568, 16, 246, "Input"],
+Cell[3116, 114, 311, 10, 168, "Output"]
+}, Open  ]],
+Cell[3442, 127, 579, 17, 188, "Input"],
+Cell[CellGroupData[{
+Cell[4046, 148, 145, 3, 129, "Input"],
+Cell[4194, 153, 312, 10, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4543, 168, 94, 1, 129, "Input"],
+Cell[4640, 171, 289, 10, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4966, 186, 144, 3, 129, "Input"],
+Cell[5113, 191, 925, 32, 229, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6075, 228, 147, 3, 129, "Input"],
+Cell[6225, 233, 2436, 78, 357, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[8698, 316, 147, 3, 129, "Input"],
+Cell[8848, 321, 5903, 168, 629, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[14788, 494, 166, 3, 91, "Input"],
+Cell[14957, 499, 79, 1, 125, "Output"]
+}, Open  ]],
+Cell[15051, 503, 98, 1, 91, "Input"],
+Cell[CellGroupData[{
+Cell[15174, 508, 98, 1, 129, "Input"],
+Cell[15275, 511, 287, 10, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[15599, 526, 128, 2, 129, "Input"],
+Cell[15730, 530, 287, 10, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[16054, 545, 130, 2, 129, "Input"],
+Cell[16187, 549, 267, 9, 169, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[16491, 563, 132, 2, 129, "Input"],
+Cell[16626, 567, 1200, 40, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[17863, 612, 130, 2, 129, "Input"],
+Cell[17996, 616, 2962, 88, 259, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[20995, 709, 118, 2, 129, "Input"],
+Cell[21116, 713, 978, 33, 257, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[22131, 751, 155, 3, 129, "Input"],
+Cell[22289, 756, 1259, 41, 207, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[23585, 802, 155, 3, 129, "Input"],
+Cell[23743, 807, 1279, 41, 207, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[25059, 853, 132, 2, 129, "Input"],
+Cell[25194, 857, 1198, 40, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[26429, 902, 98, 1, 129, "Input"],
+Cell[26530, 905, 924, 32, 229, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[27491, 942, 408, 12, 129, "Input"],
+Cell[27902, 956, 342, 11, 128, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[28281, 972, 96, 1, 129, "Input"],
+Cell[28380, 975, 287, 10, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[28704, 990, 128, 2, 129, "Input"],
+Cell[28835, 994, 269, 9, 169, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[29141, 1008, 123, 2, 129, "Input"],
+Cell[29267, 1012, 351, 12, 168, "Output"]
+}, Open  ]],
+Cell[29633, 1027, 784, 28, 239, "Input"],
+Cell[CellGroupData[{
+Cell[30442, 1059, 121, 2, 129, "Input"],
+Cell[30566, 1063, 70, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[30673, 1069, 124, 2, 129, "Input"],
+Cell[30800, 1073, 558, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[31395, 1098, 587, 21, 266, "Input"],
+Cell[31985, 1121, 188, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[32210, 1132, 120, 2, 129, "Input"],
+Cell[32333, 1136, 558, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[32928, 1161, 587, 21, 266, "Input"],
+Cell[33518, 1184, 292, 10, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[33847, 1199, 122, 2, 129, "Input"],
+Cell[33972, 1203, 558, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[34567, 1228, 587, 21, 266, "Input"],
+Cell[35157, 1251, 330, 11, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[35524, 1267, 392, 12, 129, "Input"],
+Cell[35919, 1281, 295, 10, 135, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[36251, 1296, 94, 1, 129, "Input"],
+Cell[36348, 1299, 289, 10, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[36674, 1314, 116, 2, 129, "Input"],
+Cell[36793, 1318, 316, 11, 190, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[37146, 1334, 338, 12, 212, "Input"],
+Cell[37487, 1348, 395, 14, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[37919, 1367, 587, 21, 266, "Input"],
+Cell[38509, 1390, 186, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[38732, 1401, 122, 2, 129, "Input"],
+Cell[38857, 1405, 72, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[38966, 1411, 122, 2, 129, "Input"],
+Cell[39091, 1415, 558, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[39686, 1440, 587, 21, 266, "Input"],
+Cell[40276, 1463, 186, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[40499, 1474, 122, 2, 129, "Input"],
+Cell[40624, 1478, 349, 12, 168, "Output"]
+}, Open  ]],
+Cell[40988, 1493, 435, 13, 129, "Input"],
+Cell[CellGroupData[{
+Cell[41448, 1510, 122, 2, 129, "Input"],
+Cell[41573, 1514, 70, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[41680, 1520, 122, 2, 129, "Input"],
+Cell[41805, 1524, 265, 9, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[42107, 1538, 283, 10, 182, "Input"],
+Cell[42393, 1550, 188, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[42618, 1561, 122, 2, 129, "Input"],
+Cell[42743, 1565, 558, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[43338, 1590, 587, 21, 266, "Input"],
+Cell[43928, 1613, 186, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[44151, 1624, 122, 2, 129, "Input"],
+Cell[44276, 1628, 349, 12, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[44662, 1645, 372, 13, 182, "Input"],
+Cell[45037, 1660, 223, 7, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[45297, 1672, 122, 2, 129, "Input"],
+Cell[45422, 1676, 263, 9, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[45722, 1690, 323, 10, 182, "Input"],
+Cell[46048, 1702, 1110, 39, 229, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[47195, 1746, 1161, 41, 254, "Input"],
+Cell[48359, 1789, 292, 10, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[48688, 1804, 120, 2, 129, "Input"],
+Cell[48811, 1808, 558, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[49406, 1833, 350, 11, 184, "Input"],
+Cell[49759, 1846, 1065, 37, 206, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[50861, 1888, 1114, 39, 326, "Input"],
+Cell[51978, 1929, 330, 11, 203, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[52345, 1945, 71, 1, 129, "Input"],
+Cell[52419, 1948, 70, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[52526, 1954, 124, 2, 129, "Input"],
+Cell[52653, 1958, 639, 23, 199, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[53329, 1986, 1244, 40, 402, "Input"],
+Cell[54576, 2028, 2350, 47, 1090, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[56963, 2080, 724, 24, 225, "Input"],
+Cell[57690, 2106, 599, 22, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[58326, 2133, 392, 12, 184, "Input"],
+Cell[58721, 2147, 1189, 40, 317, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[59947, 2192, 1241, 42, 362, "Input"],
+Cell[61191, 2236, 368, 12, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[61596, 2253, 208, 5, 129, "Input"],
+Cell[61807, 2260, 186, 5, 128, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[62030, 2270, 267, 7, 134, "Input"],
+Cell[62300, 2279, 291, 9, 135, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[62628, 2293, 163, 5, 134, "Input"],
+Cell[62794, 2300, 258, 8, 135, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[63089, 2313, 197, 4, 129, "Input"],
+Cell[63289, 2319, 1132, 39, 229, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[64458, 2363, 1161, 41, 254, "Input"],
+Cell[65622, 2406, 292, 10, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[65951, 2421, 120, 2, 129, "Input"],
+Cell[66074, 2425, 641, 23, 199, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[66752, 2453, 122, 2, 129, "Input"],
+Cell[66877, 2457, 72, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[66986, 2463, 122, 2, 129, "Input"],
+Cell[67111, 2467, 265, 9, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[67413, 2481, 315, 7, 129, "Input"],
+Cell[67731, 2490, 484, 15, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[68252, 2510, 275, 7, 129, "Input"],
+Cell[68530, 2519, 712, 23, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[69279, 2547, 201, 4, 129, "Input"],
+Cell[69483, 2553, 121, 2, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[69641, 2560, 166, 4, 129, "Input"],
+Cell[69810, 2566, 147, 3, 160, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[69994, 2574, 149, 3, 129, "Input"],
+Cell[70146, 2579, 95, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[70278, 2585, 122, 2, 129, "Input"],
+Cell[70403, 2589, 99, 2, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[70539, 2596, 120, 2, 129, "Input"],
+Cell[70662, 2600, 99, 2, 125, "Output"]
+}, Open  ]],
+Cell[70776, 2605, 333, 10, 129, "Input"],
+Cell[CellGroupData[{
+Cell[71134, 2619, 122, 2, 129, "Input"],
+Cell[71259, 2623, 188, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[71484, 2634, 143, 3, 129, "Input"],
+Cell[71630, 2639, 188, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[71855, 2650, 116, 2, 129, "Input"],
+Cell[71974, 2654, 70, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[72081, 2660, 147, 3, 129, "Input"],
+Cell[72231, 2665, 188, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[72456, 2676, 171, 4, 129, "Input"],
+Cell[72630, 2682, 395, 13, 205, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[73062, 2700, 83, 2, 129, "Input"],
+Cell[73148, 2704, 315, 11, 216, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[73500, 2720, 83, 2, 129, "Input"],
+Cell[73586, 2724, 290, 10, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[73913, 2739, 173, 4, 129, "Input"],
+Cell[74089, 2745, 371, 13, 205, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[74497, 2763, 83, 2, 129, "Input"],
+Cell[74583, 2767, 315, 11, 216, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[74935, 2783, 333, 12, 243, "Input"],
+Cell[75271, 2797, 523, 19, 216, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[75831, 2821, 553, 20, 243, "Input"],
+Cell[76387, 2843, 408, 14, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[76832, 2862, 171, 4, 129, "Input"],
+Cell[77006, 2868, 1020, 35, 322, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[78063, 2908, 83, 2, 129, "Input"],
+Cell[78149, 2912, 688, 23, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[78874, 2940, 767, 24, 182, "Input"],
+Cell[79644, 2966, 712, 23, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[80393, 2994, 357, 10, 134, "Input"],
+Cell[80753, 3006, 364, 11, 135, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[81154, 3022, 96, 1, 129, "Input"],
+Cell[81253, 3025, 371, 13, 205, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[81661, 3043, 465, 15, 227, "Input"],
+Cell[82129, 3060, 337, 11, 216, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[82503, 3076, 344, 12, 243, "Input"],
+Cell[82850, 3090, 345, 12, 197, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[83232, 3107, 96, 1, 129, "Input"],
+Cell[83331, 3110, 1020, 35, 322, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[84388, 3150, 1064, 36, 359, "Input"],
+Cell[85455, 3188, 688, 23, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[86180, 3216, 96, 1, 129, "Input"],
+Cell[86279, 3219, 371, 13, 205, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[86687, 3237, 393, 14, 227, "Input"],
+Cell[87083, 3253, 312, 11, 216, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[87432, 3269, 96, 1, 129, "Input"],
+Cell[87531, 3272, 186, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[87754, 3283, 200, 5, 129, "Input"],
+Cell[87957, 3290, 369, 13, 205, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[88363, 3308, 83, 2, 129, "Input"],
+Cell[88449, 3312, 313, 11, 216, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[88799, 3328, 98, 1, 129, "Input"],
+Cell[88900, 3331, 72, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[89009, 3337, 96, 1, 129, "Input"],
+Cell[89108, 3340, 186, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[89331, 3351, 98, 1, 129, "Input"],
+Cell[89432, 3354, 371, 13, 205, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[89840, 3372, 96, 1, 129, "Input"],
+Cell[89939, 3375, 1018, 35, 322, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[90994, 3415, 200, 5, 129, "Input"],
+Cell[91197, 3422, 526, 17, 206, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[91760, 3444, 83, 2, 129, "Input"],
+Cell[91846, 3448, 470, 16, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[92353, 3469, 121, 2, 129, "Input"],
+Cell[92477, 3473, 220, 7, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[92734, 3485, 124, 2, 129, "Input"],
+Cell[92861, 3489, 72, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[92970, 3495, 122, 2, 129, "Input"],
+Cell[93095, 3499, 188, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[93320, 3510, 95, 1, 129, "Input"],
+Cell[93418, 3513, 371, 13, 205, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[93826, 3531, 391, 14, 227, "Input"],
+Cell[94220, 3547, 410, 14, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[94667, 3566, 120, 2, 129, "Input"],
+Cell[94790, 3570, 99, 2, 125, "Output"]
+}, Open  ]],
+Cell[94904, 3575, 781, 27, 239, "Input"],
+Cell[CellGroupData[{
+Cell[95710, 3606, 665, 23, 225, "Input"],
+Cell[96378, 3631, 689, 23, 199, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[97104, 3659, 124, 2, 129, "Input"],
+Cell[97231, 3663, 639, 23, 199, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[97907, 3691, 122, 2, 129, "Input"],
+Cell[98032, 3695, 72, 1, 125, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[98141, 3701, 122, 2, 129, "Input"],
+Cell[98266, 3705, 556, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[98859, 3730, 587, 21, 266, "Input"],
+Cell[99449, 3753, 188, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[99674, 3764, 122, 2, 129, "Input"],
+Cell[99799, 3768, 641, 23, 199, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[100477, 3796, 122, 2, 129, "Input"],
+Cell[100602, 3800, 558, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[101197, 3825, 587, 21, 266, "Input"],
+Cell[101787, 3848, 188, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[102012, 3859, 122, 2, 129, "Input"],
+Cell[102137, 3863, 556, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[102730, 3888, 587, 21, 266, "Input"],
+Cell[103320, 3911, 289, 10, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[103646, 3926, 122, 2, 129, "Input"],
+Cell[103771, 3930, 220, 7, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[104028, 3942, 122, 2, 129, "Input"],
+Cell[104153, 3946, 641, 23, 199, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[104831, 3974, 122, 2, 129, "Input"],
+Cell[104956, 3978, 556, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[105549, 4003, 587, 21, 266, "Input"],
+Cell[106139, 4026, 188, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[106364, 4037, 124, 2, 129, "Input"],
+Cell[106491, 4041, 558, 20, 239, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[107086, 4066, 587, 21, 266, "Input"],
+Cell[107676, 4089, 368, 12, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[108081, 4106, 94, 1, 129, "Input"],
+Cell[108178, 4109, 371, 13, 205, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[108586, 4127, 393, 14, 227, "Input"],
+Cell[108982, 4143, 315, 11, 216, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[109334, 4159, 122, 2, 129, "Input"],
+Cell[109459, 4163, 221, 7, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[109717, 4175, 122, 2, 129, "Input"],
+Cell[109842, 4179, 186, 6, 168, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[110065, 4190, 148, 3, 129, "Input"],
+Cell[110216, 4195, 488, 17, 199, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[110741, 4217, 514, 18, 219, "Input"],
+Cell[111258, 4237, 292, 10, 170, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[111587, 4252, 289, 9, 201, "Input"],
+Cell[111879, 4263, 273, 9, 163, "Output"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

@@ -1,0 +1,72 @@
+\documentclass[a4paper, 11pt]{article}
+\usepackage{graphicx, float, url, hyperref, lscape, afterpage, amsthm, amsmath, mathtools}
+
+\begin{document}
+\textbf{9.} Consider a scalar deterministic system, $x_t = Ax_{t-1} + B_{t-1}$, with cost function $\sum_{t=0}^{h-1} Qu_t^2 + x_h^2$. Show that from first principles (not simply by substituting values into the Riccati equation), that in terms of time to go $s$, $\Pi_s^{-1}$ obeys a linear recurrence and that
+
+\begin{equation}\label{eqn:pi}
+\Pi_s = \left[ \frac{B}{Q(A^2-1)} + \left( 1 - \frac{B^2}{Q(A^2-1)} \right) A^{-2s} \right].
+\end{equation}
+
+Under what conditions does $\Pi_s$ tend to a limit as $s \rightarrow \infty$? What are the limiting forms of $\Pi_s$ and $\Gamma_s$?
+\\
+\\
+\textbf{Solution.} Given the plant equation and cost function above and assuming the LQ Regulation principle applies, we will have the following values:
+\begin{align*}
+c(x, u, t) &= Q u_t^2 &&\quad \rightarrow \quad \Pi_t = Q, R = 0, S = 0, \text{and}\: S^T = 0.\\
+c(x, u, h) &= x_h^2 &&\quad \rightarrow \quad \Pi_h = 1
+\end{align*}
+
+In terms of time to go, $s$, the Riccati equation is
+\begin{align*}
+\Pi_{s+1} &= f(\Pi_s)\\
+f(\Pi) &= A^2\Pi - \frac{(AB)^2}{Q + B^2\Pi}\\
+\Aboxed{\Pi_{s+1} &= A^2\Pi_s - \frac{(AB)^2}{Q + B^2\Pi_s}}
+\end{align*}
+
+Now we compute the cost matrices in terms of time to go, $\Pi_s$.
+\begin{align*}
+\Pi_0 &= 1 \\
+\Pi_1 &= A^2\Pi_0 - \frac{(AB)^2}{Q + B^2\Pi_0} = A^2 - \frac{(AB)^2}{Q + B^2} \\
+\Pi_1 &= \frac{A^2Q}{B^2+Q} \\
+\Pi_2 &= A^2\Pi_1 - \frac{(AB)^2}{Q + B^2\Pi_1} = A^2\frac{A^2Q}{B^2+Q} - \frac{(AB)^2}{Q+B^2\frac{A^2Q}{B^2+Q}} \\
+\Pi_2 &= \frac{A^4Q}{(1+A^2)B^2+Q}
+\end{align*}
+
+Similarly, one can show that
+\begin{align*}
+\Pi_3 &= \frac{A^6Q}{(1+A^2+A^4)B^2+Q} \\
+\Pi_4 &= \frac{A^8Q}{(1+A^2+A^4+A^6)B^2+Q} \\
+\Pi_s &= \frac{A^{2s}Q}{\left\lbrace 1+A^2+A^4+\ldots+A^{2(s-1)} \right\rbrace B^2+Q}
+\end{align*}
+
+Using the identity
+\begin{equation*}
+\left\lbrace 1+A^2+A^4+\ldots+A^{2(s-1)}\right\rbrace = \sum_{x=0}^{s-1}A^{2x} = \frac{A^{2s}-1}{A^2-1}
+\end{equation*}
+
+The cost matrix in terms of time to go, $\Pi_s$ is now
+\begin{equation}\label{eqn:mypi}
+\boxed{\Pi_s = \frac{A^{2s}Q}{\left( \frac{A^{2s}-1}{A^2-1} \right) B^2+ Q}}
+\end{equation}
+
+We need to show that equation (\ref{eqn:mypi}) is indeed equal to equation (\ref{eqn:pi}) prescribed in the question earlier. From equation (\ref{eqn:mypi}),
+\begin{align*}
+\Pi_s^{-1} &= \frac{\left( \frac{A^{2s}-1}{A^2-1} \right) B^2+ Q}{A^{2s}Q} \\
+&= \frac{\left( \frac{A^{2s}-1}{A^2-1} \right) B^2}{A^{2s}Q} + \frac{1}{A^{2s}} \\
+&= \frac{\left( A^{2s}-1 \right)B^2}{A^{2s}(A^2-1)Q} + \frac{1}{A^{2s}} \\
+&= \frac{B^2A^{2s}}{A^{2s}(A^2-1)Q} + \frac{1}{A^{2s}} -  \frac{B^2}{A^{2s}(A^2-1)Q}\\
+&= \frac{B^2}{Q(A^2-1)} + \left(1 - \frac{B^2}{Q(A^2-1)}\right) A^{-2s} \\
+\Aboxed{\Pi_s &= \left[ \frac{B^2}{Q(A^2-1)} + \left(1 - \frac{B^2}{Q(A^2-1)}\right) A^{-2s} \right] ^{-1}}
+\end{align*}
+As $s \rightarrow \infty$, $\Pi_\infty = \frac{Q(A^2-1)}{B^2}$. This limit exists provided that $B\not=0$. The gain matrix is now 
+\begin{align*}
+\Gamma_{s+1} &= A - \frac{AB^2\Pi_s}{Q+B^2\Pi_s} \\
+\Gamma_\infty &= A - \frac{AB^2\Pi_\infty}{Q+B^2\Pi_\infty} \\
+&= A - \frac{AQ(A^2-1)}{Q+Q(A^2-1)} = A - \frac{A^3Q-AQ}{A^2Q-1} \\
+&= \frac{A^3Q-A-A^3Q+AQ}{A^2Q-1} = \frac{AQ-A}{A^2Q-1} \\
+\Aboxed{\Gamma_\infty &= \frac{Q-1}{AQ-1/A}}\\
+\end{align*}
+In summary, the limiting forms $\Pi_\infty$ and $\Gamma_\infty$ will exist given that $A, B, Q \not= 0$.
+
+\end{document}
