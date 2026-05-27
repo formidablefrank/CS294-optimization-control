@@ -1,2 +1,28 @@
-# CS294-optimization-control
-Optimization and control coursework from the Master of Science in Computer Science program at the University of the Philippines Diliman (2015-2016)
+# CS294 Optimization and Control
+
+Here are coursework materials for optimization and control theory as part of my Master of Science in Computer Science program. This repository contains problem sets and exercises covering continuous-time optimal control, dynamic programming, and control systems analysis. The materials demonstrate my understanding of advanced mathematical optimization techniques and their applications to control systems design.
+
+## Technical Skills & Learning Objectives
+
+I developed proficiency with:
+
+**Software Stack**: LaTeX, Mathematica
+
+**Core Competencies**:
+- Formulate and solve optimal control problems using dynamic programming
+- Analyze continuous-time control systems with scalar and multidimensional state variables
+- Apply Hamilton-Jacobi-Bellman equations for value function computation
+- Develop cost functions and performance metrics for control system design
+- Implement numerical methods for optimization and control
+- Synthesize theoretical concepts into practical problem-solving
+
+## Coding Exercises & Problem Sets
+
+The repository includes solved problem sets from optimization and control theory, organized by topic. Each exercise demonstrates the application of fundamental principles:
+
+- **Dynamic Programming**: Continuous-time systems with infinite and finite horizons
+- **Optimal Control**: Development of optimal control laws and value functions
+- **Control System Analysis**: Stability analysis, cost function design, and performance optimization
+- **Mathematical Methods**: Application of calculus of variations and PDE techniques to control problems
+
+Solutions employ rigorous mathematical derivations with detailed step-by-step analysis.
