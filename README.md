@@ -1,12 +1,12 @@
-# Optimization and Control Coursework
+# CS294 Optimization and Control
 
 ## Repository Description
 
-I developed comprehensive coursework materials for optimization and control theory as part of my Master of Science in Computer Science program. This repository contains rigorous problem sets and exercises covering continuous-time optimal control, dynamic programming, and control systems analysis. The materials demonstrate my understanding of advanced mathematical optimization techniques and their applications to control systems design.
+Here are coursework materials for optimization and control theory as part of my Master of Science in Computer Science program. This repository contains problem sets and exercises covering continuous-time optimal control, dynamic programming, and control systems analysis. The materials demonstrate my understanding of advanced mathematical optimization techniques and their applications to control systems design.
 
 ## Technical Skills & Learning Objectives
 
-Through this coursework, I developed proficiency with:
+I developed proficiency with:
 
 **Software Stack**: LaTeX, Mathematica
 
@@ -28,17 +28,6 @@ The repository includes solved problem sets from optimization and control theory
 - **Mathematical Methods**: Application of calculus of variations and PDE techniques to control problems
 
 Solutions employ rigorous mathematical derivations with detailed step-by-step analysis.
-
-## Usage
-
-Review the problem sets in the `Probsets/` directory to explore specific topics. The materials serve as reference for understanding optimization theory and its applications:
-
-```
-Probsets/         - Complete problem sets with solutions
-  threethree.tex  - Dynamic programming and optimal control
-  twonine.tex     - Control systems analysis
-  threesix.tex    - Additional optimization problems
-```
 
 ## References
 
