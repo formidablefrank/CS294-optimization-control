@@ -1,7 +1,5 @@
 # CS294 Optimization and Control
 
-## Repository Description
-
 Here are coursework materials for optimization and control theory as part of my Master of Science in Computer Science program. This repository contains problem sets and exercises covering continuous-time optimal control, dynamic programming, and control systems analysis. The materials demonstrate my understanding of advanced mathematical optimization techniques and their applications to control systems design.
 
 ## Technical Skills & Learning Objectives
@@ -28,9 +26,3 @@ The repository includes solved problem sets from optimization and control theory
 - **Mathematical Methods**: Application of calculus of variations and PDE techniques to control problems
 
 Solutions employ rigorous mathematical derivations with detailed step-by-step analysis.
-
-## References
-
-- Stengel, R. F. (2014). *Optimal Control and Estimation*. Dover Publications.
-- Kirk, D. E. (2004). *Optimal Control Theory: An Introduction*. Dover Publications.
-- Bryson, A. E., & Ho, Y. C. (1975). *Applied Optimal Control*. Hemisphere Publishing.
